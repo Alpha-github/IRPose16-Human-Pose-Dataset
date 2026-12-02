@@ -1,6 +1,6 @@
 # IRPose16 Human Pose Dataset
 ## Overview
-IRPose16 is a high-resolution infrared human-pose dataset created using low-cost reflective markers. It includes recordings from **10 participants**, totaling **100,000+ frames** with **16 keypoints** per frame. Movements are fully controlled, and annotations are generated using automated detection and temporal linking, followed by manual review. The dataset supports pose estimation, motion tracking, and low-visibility analysis.
+IRPose16 is a high-resolution infrared human pose dataset created using low-cost reflective markers. It includes recordings from **10 participants**, totaling **100,000+ frames** with **16 keypoints** per frame. Movements are fully controlled, and annotations are generated using automated detection and temporal linking, followed by manual review. The dataset supports pose estimation, motion tracking, and low-visibility analysis.
 
 ---
 
